@@ -106,3 +106,5 @@ VPN도 주소가 겹치면 목적지 구분이 어려워지고 재주소화나 �
 - 연결할 망과 주소 중복을 피하고 확장 여유를 남긴다.
 
 이전 글: [방화벽과 외부 접속]({% post_url /Coursework/Network/2026-10-07-firewall-external-access %})
+
+다음 글: [네트워크 문제 해결 사다리]({% post_url /Coursework/Network/2026-10-07-network-troubleshooting %})
